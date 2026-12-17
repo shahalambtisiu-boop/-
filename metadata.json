@@ -1,0 +1,8 @@
+{
+  "name": "মাদ্রাসা রুটিন",
+  "description": "শাহ আলম মাদ্রাসার জন্য সম্পূর্ণ অফলাইন অটো ক্লাস রুটিন জেনারেটর ও ব্যবস্থাপনা অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
